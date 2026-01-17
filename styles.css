@@ -1,0 +1,57 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Rubik";
+  color: white;
+}
+.container{
+  display: grid;
+  grid-template-columns: repeat(5, 20%);
+  grid-template-rows: repeat(4, 25vh);
+}
+aside{
+  grid-area: 1/ 1/ 5/ 2;
+  background-color: rgb(0, 28, 66);
+
+  font-weight: 500;
+}
+header{
+  background-color: pink;
+  grid-area: 1/ 2/ 2/ 6;
+}
+main{
+  background-color: yellow;
+  grid-area: 2/2/5/6;
+}
+.logo{
+  margin: 30px 35px;
+  font-size: 28px;
+  font-weight: 700;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center ;
+}
+.tabs1>div, .tabs2>div{
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.tabs1, .tabs2{
+  margin: 30px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+
+}
+aside svg{
+  width: 36px;
+  height: 36px;
+  fill: white;
+  margin: 5px 0px;
+  padding: 5px 0px;
+}
