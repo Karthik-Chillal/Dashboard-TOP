@@ -74,6 +74,9 @@ aside svg {
   margin: 5px 0px;
   padding: 5px 0px;
 }
+.sidebar-tab{
+  cursor: pointer;
+}
 
 /* --- Header Styling --- */
 .upper-header {
@@ -207,7 +210,8 @@ aside svg {
   width: calc(100% - 20px);
   display: grid;
   gap: 15px;
-  grid-template-columns: repeat(2, 50%);
+  grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+  grid-template-rows: repeat(auto-fit, 1fr);
 }
 
 /* --- Card Components --- */
@@ -223,29 +227,48 @@ aside svg {
 
 .card-title {
   height: 30%;
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 400;
 }
 
 .card-desc {
   height: 75%;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 300;
 }
 
 /* --- Right Sidebar Styling --- */
 .right-main {
   width: 30%;
+  height: 100%;
   background-color: hsl(0, 0%, 10%);
   margin: 5px 10px;
   border-radius: 20px;
   display: grid;
+  gap: 15px;
   grid-template-columns: repeat(1, 100%);
-  grid-template-rows: repeat(2, 50%);
+  grid-template-rows: repeat(2, 1fr);
+  padding: 20px 5px 0px 5px;
 }
 
 .right-top-main .card {
-  margin: 10px;
-  height: calc(100% - 25px);
+
+  height: calc(100% - 34px);
   border: none;
+}
+.title-right-top-main{
+  font-size: 24px;
+  font-weight: 700;
+  padding: 5px;
+}
+.content{
+  padding: 15px;
+}
+.title-right-bot-main{
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.right-bot-main .card{
+  border: none;
+  height: calc(100% - 34px);
 }
