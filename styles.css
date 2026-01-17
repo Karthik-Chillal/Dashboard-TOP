@@ -112,11 +112,11 @@ aside svg{
 .lower-header{
   background-color: hsl(0, 0%, 10%);
   height: 60%;
+  display: flex;
 }
 header{
   display: flex;
   flex-direction: column;
-
 }
 .lower-left-header{
   display: flex;
@@ -135,4 +135,27 @@ header{
 .lower-head-name{
   font-size: 36px;
   font-weight: 800px;
+}
+.lower-header-space{
+  flex: auto;
+  width: 100px;
+}
+.lower-right-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: auto;
+  height: 100%;
+  padding: 50px;
+
+}
+.lower-right-header > button {
+  border: none;
+  height: 40px;
+  padding: 5px 20px;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 20px;
+  background-color: hsl(190, 100%, 45%);
+  margin: 5px 20px;
 }
