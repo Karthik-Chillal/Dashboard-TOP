@@ -1,96 +1,99 @@
-*{
+/* --- Global Styles --- */
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: "Rubik";
   color: white;
 }
-body{
+
+body {
   background-color: hsl(0, 0%, 0%);
 }
-.container{
+
+/* --- Layout Structure --- */
+.container {
   display: grid;
   grid-template-columns: repeat(5, 20%);
   grid-template-rows: repeat(5, 20vh);
 }
-aside{
+
+aside {
   grid-area: 1/ 1/ 6/ 2;
   background-color: hsl(0, 0%, 10%);
   border-radius: 20px;
-
   font-weight: 500;
   margin: 10px;
 }
-header{
-  /* background-color: pink; */
+
+header {
   grid-area: 1/ 2/ 2/ 6;
   border-radius: 20px;
   margin: 10px;
   background-color: hsl(0, 0%, 10%);
+  display: flex;
+  flex-direction: column;
 }
-main{
-  /* background-color: yellow; */
+
+main {
   grid-area: 2/2/6/6;
   display: flex;
   margin: 10px;
 }
-.logo{
+
+/* --- Sidebar Components --- */
+.logo {
   margin: 30px 35px;
   font-size: 28px;
   font-weight: 700;
   display: flex;
   justify-content: flex-start;
-  align-items: center ;
-}
-.tabs1>div, .tabs2>div{
-  height: 50px;
-  font-size: 18px;
-  display: flex;
-  justify-content: center;
   align-items: center;
-
 }
-.tabs1, .tabs2{
+
+.tabs1, .tabs2 {
   margin: 30px 30px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-
 }
-aside svg{
+
+.tabs1>div, .tabs2>div {
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+aside svg {
   width: 36px;
   height: 36px;
   fill: white;
   margin: 5px 0px;
   padding: 5px 0px;
 }
-.upper-header{
+
+/* --- Header Styling --- */
+.upper-header {
   height: 40%;
   background-color: hsl(0, 0%, 10%);
   width: 100%;
   display: flex;
   border-radius: 20px;
 }
-.upper-left-header{
+
+.upper-left-header {
   width: 70%;
   height: 100%;
   display: flex;
   justify-content: flex-start;
   padding: 0px 60px;
   align-items: center;
+}
 
-
-}
-.profile-pic > img{
-  border-radius: 50%;
-}
-.upper-header svg{
-  width: 30px;
-  height: 30px;
-  fill: white;
-}
-.upper-left-header input{
+.upper-left-header input {
   margin: 0px 20px;
   width: 600px;
   height: 36px;
@@ -100,11 +103,10 @@ aside svg{
   padding: 0px 20px;
   background-color: hsl(0, 0%, 40%);
   font-size: 18px;
-  /* color: black; */
   font-weight: 600;
-
 }
-.upper-right-header{
+
+.upper-right-header {
   width: 30%;
   height: 100%;
   display: flex;
@@ -115,51 +117,34 @@ aside svg{
   font-weight: 600;
   border-radius: 20px;
 }
-.name{
-  padding: 5px;
-  margin: 0px 10px;
-}
-.lower-header{
+
+.lower-header {
   background-color: hsl(0, 0%, 10%);
   height: 60%;
   display: flex;
   border-radius: 20px;
 }
-header{
-  display: flex;
-  flex-direction: column;
-}
-.lower-left-header{
+
+.lower-left-header {
   display: flex;
   align-items: center;
   width: 50%;
   padding: 0 60px;
 }
-.greeting-name{
-  margin: 20px 30px;
-  margin-bottom: 5px;
-}
-.greeting{
-  font-size: 16px;
-  font-weight: 500;
-}
-.lower-head-name{
-  font-size: 36px;
-  font-weight: 800px;
-}
-.lower-header-space{
+
+.lower-header-space {
   flex: auto;
   width: 100px;
 }
-.lower-right-header{
+
+.lower-right-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex: auto;
   height: 100%;
-  /* padding: 50px; */
-
 }
+
 .lower-right-header > button {
   border: none;
   height: 40px;
@@ -171,54 +156,96 @@ header{
   margin: 5px 20px;
 }
 
-.left-main{
+/* --- Shared Elements (Icons/Text) --- */
+.profile-pic > img {
+  border-radius: 50%;
+}
+
+.upper-header svg {
+  width: 30px;
+  height: 30px;
+  fill: white;
+}
+
+.name {
+  padding: 5px;
+  margin: 0px 10px;
+}
+
+.greeting-name {
+  margin: 20px 30px;
+  margin-bottom: 5px;
+}
+
+.greeting {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.lower-head-name {
+  font-size: 36px;
+  font-weight: 800; /* Fixed: 800px to 800 */
+}
+
+/* --- Main Content Section --- */
+.left-main {
   width: 70%;
   height: calc(100% - 5px);
-  padding:25px 20px;
+  padding: 25px 20px;
   background-color: hsl(0, 0%, 10%);
   border-radius: 20px;
-  /* margin: 0px 10px; */
-  /* background-color: rgb(143, 143, 0); */
 }
-.right-main{
-  width: 30%;
-  display: flex;
-  flex-direction: column;
-  /* background-color: cyan; */
-}
-.title-left-main{
+
+.title-left-main {
   font-size: 26px;
   font-weight: 600;
   padding: 5px 5px;
 }
-.left-main-card-container{
-  /* background-color: pink; */
+
+.left-main-card-container {
   height: calc(100% - 30px);
   width: calc(100% - 20px);
   display: grid;
   gap: 15px;
-  grid-template-columns: repeat(2,50%);
+  grid-template-columns: repeat(2, 50%);
 }
-.card{
 
-  /* border: 2px solid red; */
+/* --- Card Components --- */
+.card {
   border-radius: 10px;
-  /* border: 1px solid orange; */
   border-left: 10px solid orange;
-  padding: 5px 5px;
+  padding: 5px 10px;
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
   background-color: hsl(0, 0%, 18%);
-
 }
-.card-title{
+
+.card-title {
   height: 30%;
   font-size: 24px;
   font-weight: 400;
 }
-.card-desc{
+
+.card-desc {
   height: 75%;
   font-size: 16px;
   font-weight: 300;
+}
+
+/* --- Right Sidebar Styling --- */
+.right-main {
+  width: 30%;
+  background-color: hsl(0, 0%, 10%);
+  margin: 5px 10px;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: repeat(1, 100%);
+  grid-template-rows: repeat(2, 50%);
+}
+
+.right-top-main .card {
+  margin: 10px;
+  height: calc(100% - 25px);
+  border: none;
 }
