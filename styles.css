@@ -6,15 +6,15 @@
   color: white;
 }
 body{
-  background-color: black;
+  background-color: hsl(0, 0%, 15%);
 }
 .container{
   display: grid;
   grid-template-columns: repeat(5, 20%);
-  grid-template-rows: repeat(4, 25vh);
+  grid-template-rows: repeat(5, 20vh);
 }
 aside{
-  grid-area: 1/ 1/ 5/ 2;
+  grid-area: 1/ 1/ 6/ 2;
   background-color: rgb(0, 28, 66);
 
   font-weight: 500;
@@ -24,8 +24,9 @@ header{
   grid-area: 1/ 2/ 2/ 6;
 }
 main{
-  background-color: yellow;
-  grid-area: 2/2/5/6;
+  /* background-color: yellow; */
+  grid-area: 2/2/6/6;
+  display: flex;
 }
 .logo{
   margin: 30px 35px;
@@ -156,6 +157,31 @@ header{
   font-size: 20px;
   font-weight: 600;
   border-radius: 20px;
-  background-color: hsl(190, 100%, 45%);
+  background-color: hsl(198, 100%, 40%);
   margin: 5px 20px;
+}
+
+.left-main{
+  width: 70%;
+  height: 100%;
+  padding:25px 20px;
+  background-color: rgb(143, 143, 0);
+}
+.right-main{
+  width: 30%;
+  background-color: cyan;
+}
+.title-left-main{
+  font-size: 26px;
+}
+.left-main-card-container{
+  background-color: pink;
+  height: calc(100% - 30px);
+  display: grid;
+  grid-template-columns: repeat(2,50%);
+}
+.card{
+  margin: 5px 5px;
+  border: 2px solid red;
+  border-radius: 10px;
 }
